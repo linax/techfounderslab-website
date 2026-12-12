@@ -7,11 +7,7 @@ import { workshopApproach, workshopExperience, workshopFaq, workshopInstructor, 
 const title = "Talleres y charlas";
 const description = "Talleres y charlas de Carolina Lagos sobre IA para desarrollar software, IA para MVPs y cómo pasar de una idea a un MVP, para universidades, empresas y programas de emprendimiento.";
 
-export const metadata: Metadata = {
-  title,
-  description,
-  openGraph: { type: "website", locale: "es_CL", siteName: "TechFoundersLab", title: `${title} | TechFoundersLab`, description },
-};
+export const metadata: Metadata = { title, description };
 
 export default function WorkshopsPage() {
   return <>

@@ -57,5 +57,5 @@ function Field({ label, name, type = "text", autoComplete, maxLength = 200 }: { 
 }
 
 function Select({ label, name, options, defaultValue }: { label: string; name: string; options: Option[]; defaultValue?: string }) {
-  return <label className="grid gap-2 text-sm font-bold">{label}<select required name={name} defaultValue={defaultValue ?? ""} className="h-12 rounded-xl border border-white/20 bg-white/10 px-3 font-normal">{!defaultValue && <option value="" disabled className="text-slate-900">Elige una opción</option>}{options.map((option) => <option key={option.value} value={option.value} className="text-slate-900">{option.label}</option>)}</select></label>;
+  return <label className="grid gap-2 text-sm font-bold">{label}<select required name={name} defaultValue={defaultValue ?? ""} className="h-12 rounded-xl border border-white/20 bg-white/10 px-3 font-normal">{!defaultValue && <option value="" disabled className="text-slate-800">Elige una opción</option>}{options.map((option) => <option key={option.value} value={option.value} className="text-slate-900">{option.label}</option>)}</select></label>;
 }
