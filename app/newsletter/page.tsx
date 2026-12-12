@@ -16,10 +16,10 @@ export default async function NewsletterPage() {
         <div>
             <p className="eyebrow text-teal-400!">Newsletter TechFoundersLab</p>
             <h1 className="mt-5 max-w-3xl text-balance text-4xl font-black leading-[.98] tracking-[-.055em] sm:text-6xl">Una pausa para pensar más allá del código.</h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">Cada semana: una idea de fondo, aprendizajes prácticos y herramientas para navegar la transformación tecnológica con criterio.</p>
+            <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">Cada quince días: una idea de fondo, aprendizajes prácticos y herramientas para navegar la transformación tecnológica con criterio.</p>
         </div>
         <div className="rounded-3xl bg-white p-6 text-[#101827] shadow-2xl sm:p-9">
-            <p className="eyebrow">Cada semana</p>
+            <p className="eyebrow">Quincenal</p>
             <h2 className="mt-3 text-3xl font-black tracking-tight sm:text-4xl">Recíbelo en tu correo.</h2>
             <p className="mt-4 leading-7 text-slate-600">Ideas, aprendizajes y herramientas sobre IA, tecnología y creación de productos, directo en tu correo.</p>
             <NewsletterForm />

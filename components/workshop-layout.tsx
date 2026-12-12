@@ -11,7 +11,7 @@ export function WorkshopHero({ eyebrow, title, text, facts, back }: { eyebrow: s
       <h1 className="mt-5 max-w-4xl text-balance text-4xl font-black leading-[1.02] tracking-[-.045em] sm:text-6xl">{title}</h1>
       <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">{text}</p>
       <dl className="mt-14 grid gap-x-10 gap-y-5 border-t border-white/15 pt-6 sm:grid-cols-3">
-        {facts.map((fact) => <div key={fact.label}><dt className="text-xs font-bold uppercase tracking-widest text-slate-500">{fact.label}</dt><dd className="mt-2 leading-6 text-slate-200">{fact.value}</dd></div>)}
+        {facts.map((fact) => <div key={fact.label}><dt className="text-xs font-bold uppercase tracking-widest text-slate-400">{fact.label}</dt><dd className="mt-2 leading-6 text-slate-200">{fact.value}</dd></div>)}
       </dl>
     </div>
   </section>;

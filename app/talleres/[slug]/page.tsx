@@ -15,11 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const topic = getWorkshopTopic((await params).slug);
   if (!topic) return {};
   const description = `${topic.summary} Charla o taller práctico para ${topic.audience.charAt(0).toLowerCase()}${topic.audience.slice(1)}`;
-  return {
-    title: topic.title,
-    description,
-    openGraph: { type: "website", locale: "es_CL", siteName: "TechFoundersLab", title: `${topic.title} | TechFoundersLab`, description },
-  };
+  return { title: topic.title, description };
 }
 
 export default async function WorkshopTopicPage({ params }: { params: Promise<{ slug: string }> }) {
