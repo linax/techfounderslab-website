@@ -99,7 +99,7 @@ export const workshopExperience = [
 // Provisional: reemplazar por el texto de Carolina.
 export const workshopInstructor = {
   name: "Carolina Lagos",
-  text: "Ingeniera y creadora de TechFoundersLab. Mira la IA, el software y el emprendimiento con ojos de ingeniera: con criterio, sin hype y pensando en lo que llega a producción.",
+  text: "Ingeniera de software, magíster en innovación y creadora de TechFoundersLab. Mira la IA, el software y el emprendimiento con ojos de ingeniera: con criterio, sin hype y pensando en lo que llega a producción.",
 };
 
 // Provisional: reemplazar por los pasos de Carolina.
