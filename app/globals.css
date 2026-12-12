@@ -1,28 +1,26 @@
 @import "tailwindcss";
 
-:root {
-  --ink: #101827;
-  --blue: #2563eb;
-  --teal: #0f766e;
-  --paper: #f4f6f8;
-  --yellow: #facc15;
+@theme inline {
+  --color-ink: #121826;
+  --color-paper: #fbfaf7;
+  --color-signal: #e4572e;
+  --color-signal-text: #c2410c;
+  --font-sans: var(--font-space-grotesk);
+  --font-mono: var(--font-space-mono);
 }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; color: var(--ink); background: #fff; font-family: Arial, Helvetica, sans-serif; }
+body { margin: 0; color: var(--color-ink); background: #fff; font-family: var(--font-sans), sans-serif; }
 a, button, input, textarea, select { outline-offset: 4px; }
-a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid var(--yellow); }
-::selection { background: #bfdbfe; color: var(--ink); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid var(--color-signal); }
+::selection { background: color-mix(in srgb, var(--color-signal) 28%, white); color: var(--color-ink); }
 
 .container-page { width: min(1180px, calc(100% - 2rem)); margin-inline: auto; }
-.eyebrow { color: var(--teal); font-size: .75rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-.display { font-size: clamp(2.75rem, 7vw, 6.7rem); line-height: .94; letter-spacing: -.065em; font-weight: 850; }
-.section-title { font-size: clamp(2rem, 4vw, 4rem); line-height: 1; letter-spacing: -.045em; font-weight: 800; }
+.eyebrow { font-family: var(--font-mono), ui-monospace, monospace; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.display { font-size: clamp(2.75rem, 7vw, 6.7rem); line-height: 1.02; letter-spacing: -.03em; font-weight: 300; }
+.section-title { font-size: clamp(2rem, 4vw, 4rem); line-height: 1.05; letter-spacing: -.03em; font-weight: 300; }
 .text-balance { text-wrap: balance; }
-.grid-lines { background-image: linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(90deg,rgba(255,255,255,.07) 1px, transparent 1px); background-size: 48px 48px; }
-.card-lift { transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
-.card-lift:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(16,24,39,.09); border-color: #bfdbfe; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
