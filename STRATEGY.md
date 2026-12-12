@@ -30,7 +30,7 @@ _Resist a change when:_ obligue a prometer resultados rápidos, a afirmar como c
 ## Key metrics
 
 - **Nuevas suscripciones confirmadas por mes** - crecimiento de la newsletter como ritmo mensual, no como total acumulado; Beehiiv.
-- **Solicitudes de capacitación** - universidades u organizaciones que piden capacitar a sus devs; tabla `collaboration_requests` en Supabase.
+- **Solicitudes de capacitación** - universidades u organizaciones que piden capacitar a sus devs; tabla `workshop_requests` en Supabase.
 - **Respuestas y comentarios** - respuestas a la newsletter y comentarios en YouTube que muestran que el contenido hizo pensar; revisión manual en Beehiiv y YouTube Studio.
 - **Tiempo de visualización** - tiempo promedio que la gente pasa viendo cada video; YouTube Studio.
 
