@@ -13,18 +13,19 @@ export default function OpenGraphImage() {
         display: "flex",
         flexDirection: "column",
         justifyContent: "space-between",
-        background: "#101827",
+        background: "#121826",
         color: "white",
         padding: "72px 80px",
       }}
     >
       <div style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 28, fontWeight: 800, letterSpacing: "-0.03em" }}>
-        <div style={{ width: 48, height: 48, display: "flex", alignItems: "center", justifyContent: "center", background: "white", color: "#101827", fontSize: 18 }}>TF</div>
+        <div style={{ width: 48, height: 48, display: "flex", alignItems: "center", justifyContent: "center", background: "#e4572e", color: "#121826", fontSize: 18 }}>TF</div>
         <span>TechFoundersLab</span>
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
+        <div style={{ width: 72, height: 4, background: "#e4572e" }} />
         <div style={{ fontSize: 64, fontWeight: 800, lineHeight: 1.05, letterSpacing: "-0.04em", maxWidth: 900 }}>Del código a la creación de oportunidades.</div>
-        <div style={{ fontSize: 28, color: "#94a3b8", maxWidth: 800 }}>IA, software e innovación con criterio, sin hype.</div>
+        <div style={{ fontSize: 28, color: "#e4572e", maxWidth: 800 }}>IA, software e innovación con criterio, sin hype.</div>
       </div>
     </div>,
     { ...size },
