@@ -87,6 +87,13 @@ export function getWorkshopTopic(slug: string) {
   return workshopTopics.find((topic) => topic.slug === slug);
 }
 
+// Provisional: reemplazar por las frases de Carolina. Parten de STRATEGY.md (sin hype, criterio, opinión honesta).
+export const workshopApproach = [
+  { title: "Un prototipo no es un producto.", text: "Con IA se llega rápido a una demo. Lo difícil viene después: validar con usuarios, mantener y escalar en producción." },
+  { title: "También se enseña cuándo no usar IA.", text: "Cada tema revisa en qué etapa ayuda, en cuál no y qué riesgos trae usarla sin método." },
+  { title: "Opinión honesta, con pros y contras.", text: "Sin promesas de resultados rápidos. Se analiza con criterio, fundamentos y mirada de negocio." },
+];
+
 // Solo experiencia que efectivamente ocurrió.
 export const workshopExperience = [
   { name: "UNICLA de México", detail: "Charla" },
