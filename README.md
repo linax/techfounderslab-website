@@ -70,4 +70,25 @@ create table public.collaboration_requests (
 alter table public.collaboration_requests enable row level security;
 ```
 
+### Tabla de solicitudes de talleres en Supabase
+
+Las solicitudes de talleres y charlas de `/talleres` se guardan aparte de las colaboraciones, para contarlas como solicitudes de capacitación. Ejecuta este SQL una vez. Los valores permitidos deben coincidir con `lib/workshop-request.ts` y con los slugs de `content/talleres.ts`; si agregas un tema o una opción, actualiza también estos `check`.
+
+```sql
+create table public.workshop_requests (
+  id bigint generated always as identity primary key,
+  name text not null,
+  email text not null,
+  organization text not null,
+  topic text not null check (topic in ('ia-para-desarrollar-software', 'ia-para-desarrollar-mvps', 'de-la-idea-al-mvp')),
+  format text not null check (format in ('charla', 'taller')),
+  modality text not null check (modality in ('presencial', 'online')),
+  audience text not null check (audience in ('estudiantes', 'equipo-desarrollo', 'area-innovacion', 'emprendedores', 'otro')),
+  consent boolean not null check (consent = true),
+  created_at timestamptz not null default now()
+);
+
+alter table public.workshop_requests enable row level security;
+```
+
 Guarda `SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY` como variables privadas en el entorno de despliegue. La clave de servicio de Supabase debe permanecer solo en el servidor.
