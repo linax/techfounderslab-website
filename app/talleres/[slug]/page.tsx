@@ -37,13 +37,13 @@ export default async function WorkshopTopicPage({ params }: { params: Promise<{ 
 
     <section className="py-16 sm:py-24"><div className="container-page grid gap-14 lg:grid-cols-[1fr_28rem] lg:gap-20">
       <div className="grid content-start gap-14">
-        <div><h2 className="eyebrow">Qué se ve</h2><ul className="mt-5 border-b border-slate-200">{topic.covers.map((item) => <li key={item} className="border-t border-slate-200 py-4 text-lg leading-7">{item}</li>)}</ul></div>
-        <div><h2 className="eyebrow">Para quién</h2><p className="mt-5 max-w-2xl text-lg leading-8 text-slate-600">{topic.audience}</p></div>
-        <div><h2 className="eyebrow">Qué se llevan</h2><ul className="mt-5 border-b border-slate-200">{topic.takeaways.map((item) => <li key={item} className="border-t border-slate-200 py-4 text-lg leading-7">{item}</li>)}</ul></div>
+        <div><h2 className="eyebrow text-signal-text">Qué se ve</h2><ul className="mt-5 border-b border-ink/15">{topic.covers.map((item) => <li key={item} className="border-t border-ink/15 py-4 text-lg leading-7">{item}</li>)}</ul></div>
+        <div><h2 className="eyebrow text-signal-text">Para quién</h2><p className="mt-5 max-w-2xl text-lg leading-8 text-ink/70">{topic.audience}</p></div>
+        <div><h2 className="eyebrow text-signal-text">Qué se llevan</h2><ul className="mt-5 border-b border-ink/15">{topic.takeaways.map((item) => <li key={item} className="border-t border-ink/15 py-4 text-lg leading-7">{item}</li>)}</ul></div>
       </div>
       <div><WorkshopRequestForm topicSlug={topic.slug} topicOptions={workshopTopics.map((item) => ({ value: item.slug, label: item.title }))} /></div>
     </div></section>
 
-    {topic.videos.length > 0 && <section className="bg-[#f4f6f8] py-16 sm:py-24"><div className="container-page"><h2 className="eyebrow">Videos</h2><p className="mt-4 max-w-3xl text-balance text-3xl font-black leading-tight tracking-[-.035em] sm:text-4xl">Para conocer el tema antes de pedirlo.</p><div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">{topic.videos.map((video) => <VideoCard key={video.id} video={{ id: video.id, title: video.title, description: "", category: topic.title, youtubeUrl: `https://www.youtube.com/watch?v=${video.id}`, thumbnailUrl: `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg` }} />)}</div></div></section>}
+    {topic.videos.length > 0 && <section className="bg-paper py-16 sm:py-24"><div className="container-page"><h2 className="eyebrow text-signal-text">Videos</h2><p className="mt-4 max-w-3xl text-balance text-3xl font-light leading-tight tracking-[-.03em] sm:text-4xl">Para conocer el tema antes de pedirlo.</p><div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">{topic.videos.map((video) => <VideoCard key={video.id} video={{ id: video.id, title: video.title, description: "", category: topic.title, youtubeUrl: `https://www.youtube.com/watch?v=${video.id}`, thumbnailUrl: `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg` }} />)}</div></div></section>}
   </>;
 }
