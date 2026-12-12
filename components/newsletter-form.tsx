@@ -48,12 +48,12 @@ export function NewsletterForm({ dark = false }: { dark?: boolean }) {
   return <form onSubmit={submit} className="mt-7 max-w-xl" aria-describedby="newsletter-note newsletter-status" aria-busy={isSubmitting}>
     <div className="flex flex-col gap-3 sm:flex-row">
       <label className="sr-only" htmlFor="newsletter-email">Correo electrónico</label>
-      <input id="newsletter-email" name="email" type="email" autoComplete="email" required maxLength={254} disabled={isSubmitting} placeholder="tu@email.com" className={`min-h-13 flex-1 rounded-xl border px-4 ${dark ? "border-white/20 bg-white/10 text-white placeholder:text-slate-300" : "border-slate-300 bg-white placeholder:text-slate-600"}`} />
-      <button className="min-h-13 rounded-xl bg-blue-600 px-6 font-bold text-white hover:bg-blue-700 disabled:cursor-wait disabled:opacity-60" type="submit" disabled={isSubmitting}>{isSubmitting ? "Enviando..." : "Quiero recibirlo"}</button>
+      <input id="newsletter-email" name="email" type="email" autoComplete="email" required maxLength={254} disabled={isSubmitting} placeholder="tu@email.com" className={`min-h-13 flex-1 border px-4 ${dark ? "border-white/20 bg-white/10 text-white placeholder:text-white/50" : "border-ink/15 bg-white placeholder:text-ink/50"}`} />
+      <button className="min-h-13 bg-signal px-6 text-ink disabled:cursor-wait disabled:opacity-60" type="submit" disabled={isSubmitting}>{isSubmitting ? "Enviando..." : "Quiero recibirlo"}</button>
     </div>
-    <label className={`mt-4 flex items-start gap-3 text-xs leading-5 ${dark ? "text-white" : "text-slate-600"}`}><input name="consent" value="true" required disabled={isSubmitting} className="mt-1 shrink-0" type="checkbox" /><span>Acepto recibir la newsletter y he leído la <LinkInline href="/privacidad">política de privacidad</LinkInline>. Podré darme de baja cuando quiera.</span></label>
-    <p id="newsletter-note" className={`mt-3 text-xs ${dark ? "text-white/90" : "text-slate-600"}`}>Frecuencia quincenal. Sin ruido ni promesas de éxito fácil.</p>
-    {message && <p id="newsletter-status" role={messageType === "error" ? "alert" : "status"} className={`mt-4 rounded-lg p-3 text-sm ${dark ? "bg-white/10 text-slate-200" : messageType === "error" ? "bg-amber-50 text-amber-900" : "bg-emerald-50 text-emerald-900"}`}>{message}</p>}
+    <label className={`mt-4 flex items-start gap-3 text-xs leading-5 ${dark ? "text-white" : "text-ink/70"}`}><input name="consent" value="true" required disabled={isSubmitting} className="mt-1 shrink-0" type="checkbox" /><span>Acepto recibir la newsletter y he leído la <LinkInline href="/privacidad">política de privacidad</LinkInline>. Podré darme de baja cuando quiera.</span></label>
+    <p id="newsletter-note" className={`mt-3 text-xs ${dark ? "text-white/80" : "text-ink/70"}`}>Frecuencia quincenal. Sin ruido ni promesas de éxito fácil.</p>
+    {message && <p id="newsletter-status" role={messageType === "error" ? "alert" : "status"} className={`mt-4 p-3 text-sm ${dark ? "bg-white/10 text-white/80" : messageType === "error" ? "bg-amber-50 text-amber-900" : "bg-emerald-50 text-emerald-900"}`}>{message}</p>}
   </form>;
 }
 
